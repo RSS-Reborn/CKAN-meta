@@ -1,0 +1,21 @@
+identifier = "SolarCurtains"
+name = "Solar Curtains"
+abstract = "Volumetric Aurorae for KSP"
+tags = ["config", "planet-pack"]
+license = "CC-BY-NC-SA-4.0"
+authors = ["rbeap"]
+ksp_version = "1.12"
+repo = "rbeap/SolarCurtains"
+
+[resources]
+homepage = "https://github.com/rbeap/Sol-VolumetricAurora"
+
+[dependencies]
+ModuleManager = "*"
+
+[conflicts]
+Sol-VolumetricAurora = "*"
+
+[[install]]
+file = "SolarCurtains"
+install_to = "GameData"
