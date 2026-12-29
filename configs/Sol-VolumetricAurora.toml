@@ -14,6 +14,9 @@ homepage = "https://github.com/rbeap/Sol-VolumetricAurora"
 [dependencies]
 Sol-Configs = "*"
 
+[conflicts]
+SolarCurtains = "*"
+
 [[install]]
 file = "Sol-Addons"
 install_to = "GameData"
