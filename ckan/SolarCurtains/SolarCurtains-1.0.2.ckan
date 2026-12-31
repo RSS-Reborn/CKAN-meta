@@ -1,0 +1,52 @@
+{
+  "spec_version": "v1.34",
+  "identifier": "SolarCurtains",
+  "name": "Solar Curtains",
+  "abstract": "Volumetric Aurorae for KSP",
+  "author": [
+    "rbeap"
+  ],
+  "version": "1.0.2",
+  "ksp_version": "1.13",
+  "license": "CC-BY-NC-SA-4.0",
+  "release_status": "stable",
+  "resources": {
+    "homepage": "https://github.com/rbeap/SolarCurtains",
+    "repository": "https://github.com/rbeap/SolarCurtains",
+    "bugtracker": "https://github.com/rbeap/SolarCurtains/issues",
+    "manual": "https://github.com/rbeap/SolarCurtains/wiki"
+  },
+  "tags": [
+    "config",
+    "planet-pack"
+  ],
+  "depends": [
+    {
+      "name": "ModuleManager"
+    }
+  ],
+  "conflicts": [
+    {
+      "name": "Sol-VolumetricAurora"
+    },
+    {
+      "name": "RealisticVolumetricAurorae"
+    }
+  ],
+  "install": [
+    {
+      "file": "GameData/SolarCurtains",
+      "install_to": "GameData"
+    }
+  ],
+  "download": "https://github.com/rbeap/SolarCurtains/releases/download/1.0.2/SolarCurtains-1.0.2.zip",
+  "download_size": 201903,
+  "download_hash": {
+    "sha1": "582C0FB15F0BAFF0C498A216065C44DA64A5765F",
+    "sha256": "DE1FE619907DBF01B5306F8AED190895A61E04C6EF115FD121CA3AF6E46A7820"
+  },
+  "download_content_type": "application/zip",
+  "install_size": 329964,
+  "release_date": "2026-12-29T14:10:25Z",
+  "x_generated_by": "rkan/0.3.7"
+}

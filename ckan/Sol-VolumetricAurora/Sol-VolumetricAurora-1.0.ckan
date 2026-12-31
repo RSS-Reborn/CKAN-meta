@@ -25,6 +25,14 @@
       "name": "Sol-Configs"
     }
   ],
+  "conflicts": [
+    {
+      "name": "SolarCurtains"
+    },
+    {
+      "name": "RealisticVolumetricAurorae"
+    }
+  ],
   "install": [
     {
       "file": "Sol-Addons",
