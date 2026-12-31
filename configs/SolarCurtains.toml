@@ -19,5 +19,5 @@ Sol-VolumetricAurora = "*"
 RealisticVolumetricAurorae = "*"
 
 [[install]]
-file = "SolarCurtains"
+file = "GameData/SolarCurtains"
 install_to = "GameData"
