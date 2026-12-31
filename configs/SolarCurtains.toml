@@ -8,13 +8,14 @@ ksp_version = "1.12"
 repo = "rbeap/SolarCurtains"
 
 [resources]
-homepage = "https://github.com/rbeap/Sol-VolumetricAurora"
+homepage = "https://github.com/rbeap/SolarCurtains"
 
 [dependencies]
 ModuleManager = "*"
 
 [conflicts]
 Sol-VolumetricAurora = "*"
+RealisticVolumetricAurorae = "*"
 
 [[install]]
 file = "SolarCurtains"
