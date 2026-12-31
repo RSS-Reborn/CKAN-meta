@@ -16,6 +16,7 @@ Sol-Configs = "*"
 
 [conflicts]
 SolarCurtains = "*"
+RealisticVolumetricAurorae = "*"
 
 [[install]]
 file = "Sol-Addons"
