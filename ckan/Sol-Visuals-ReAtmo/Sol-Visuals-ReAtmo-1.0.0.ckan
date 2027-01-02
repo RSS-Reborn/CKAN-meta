@@ -1,0 +1,23 @@
+{
+  "spec_version": "v1.34",
+  "identifier": "Sol-Visuals-ReAtmo",
+  "name": "Sol Visuals with ReAtmo",
+  "abstract": "A ReAtmo-based visual configuration choice for Sol Earth.",
+  "author": "MangoTechKSP",
+  "version": "1.0.0",
+  "ksp_version": "1.12.5",
+  "license": "CC0",
+  "kind": "metapackage",
+  "release_status": "stable",
+  "resources": {
+    "homepage": "https://github.com/MangoTechKSP/ReAtmo"
+  },
+  "provides": ["Sol-Visuals"],
+  "depends": [
+    { "name": "Sol-Core" },
+    { "name": "ReAtmo" }
+  ],
+  "conflicts": [
+    { "name": "Sol-Visuals" }
+  ]
+}
