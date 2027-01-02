@@ -1,0 +1,72 @@
+{
+  "identifier": "ReCivil",
+  "name": "ReCivil",
+  "author": "MangoTechKSP",
+  "abstract": "Real-world cities and landmarks for full-scale Sol Earth with ReAtmo.",
+  "license": "AGPL-3.0",
+  "ksp_version": "1.12.5",
+  "description": "Requires ReCam and full-scale Sol Earth (Real) with Sol-Configs, compatible terrain, textures and ReAtmo visuals. Includes bundles for Windows, Linux and macOS. The online imagery decoder requires Windows. Read the installation guide first. Do not install the EVE or Scatterer runtimes with ReAtmo. Includes an offline atlas, streamed scenery, a site editor, destructible landmarks, weather effects and airport scenery. Beijing features detailed landmarks and central-axis scenery. Vehicles, bicycles and pedestrians react to impacts. With optional BDArmory Plus, hits and nearby explosions can also damage buildings. Quick Position verifies arrival at the target. Click the ReCam pin to show or hide the panel. Enabled airports and rocket pads add validated launch sites to the stock editor. Only manual online place searches send queries to Photon. A separate compatible Mirage shader suppresses overlapping terrain lights within 500 m of buildings. ReCivil leaves ReCam and Mirage files untouched. Press Alt+Y in flight. Additional map downloads can be disabled.",
+  "resources": {
+    "homepage": "https://github.com/MangoTechKSP/ReCivil",
+    "repository": "https://github.com/MangoTechKSP/ReCivil",
+    "manual": "https://github.com/MangoTechKSP/ReCivil#installation",
+    "bugtracker": "https://github.com/MangoTechKSP/ReCivil/issues"
+  },
+  "tags": [
+    "graphics",
+    "plugin"
+  ],
+  "depends": [
+    {
+      "name": "Sol-Configs"
+    },
+    {
+      "name": "ReCam"
+    },
+    {
+      "name": "ReAtmo"
+    },
+    {
+      "name": "ModuleManager"
+    },
+    {
+      "name": "Harmony2"
+    },
+    {
+      "name": "Kopernicus",
+      "min_version": "2:release-1.12.1-242"
+    },
+    {
+      "name": "Sol-Visuals-ReAtmo"
+    }
+  ],
+  "suggests": [
+    {
+      "name": "ParallaxContinued",
+      "min_version": "1.0.3"
+    }
+  ],
+  "conflicts": [
+    {
+      "name": "Scatterer"
+    },
+    {
+      "name": "EnvironmentalVisualEnhancements"
+    }
+  ],
+  "install": [
+    {
+      "file": "GameData/ReCivil",
+      "install_to": "GameData"
+    }
+  ],
+  "spec_version": "v1.34",
+  "version": "1.4.0-beta.34",
+  "download_size": 308905988,
+  "download_hash": {
+    "sha256": "E0F9682F8F4256A844E7AB970BF8ACD73B9BB6B69A90222D2EC9FD870A78AB46"
+  },
+  "download_content_type": "application/zip",
+  "release_status": "testing",
+  "download": "https://github.com/MangoTechKSP/ReCivil/releases/download/v1.4.0-beta.34/ReCivil-Sol-1.4.0-beta.34.zip"
+}
